@@ -8,3 +8,7 @@ A Comunidade Conecta Tech é um espaço fictício criado para promover aprendiza
 - [Perguntas frequentes](faq.md)
 - [Contato](contato.md)
 - [Código de conduta](codigo-de-conduta.md)
+
+## Licença
+
+Este exercício ainda não possui uma licença definida. Antes de permitir a reutilização do conteúdo, será escolhida uma licença adequada para materiais de documentação.
